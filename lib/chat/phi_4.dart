@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:http/http.dart' as http;
 import 'package:task/message.dart';
 
@@ -28,7 +29,7 @@ class _ChatScreenState extends State<ChatScreenPhi>
   late Animation<double> _typingAnimation;
 
   // Replace with your actual Hugging Face token
-  static const String HF_TOKEN = '';
+  late String HF_TOKEN;
   // Updated API URL for Featherless AI provider
   static const String API_URL =
       'https://router.huggingface.co/v1/chat/completions';
@@ -36,6 +37,12 @@ class _ChatScreenState extends State<ChatScreenPhi>
   @override
   void initState() {
     super.initState();
+
+    // Load HF_TOKEN from .env file
+    HF_TOKEN = dotenv.env['HF_TOKEN'] ?? '';
+    if (HF_TOKEN.isEmpty) {
+      print('Warning: HF_TOKEN not found in .env file');
+    }
     _animationController = AnimationController(
       duration: Duration(milliseconds: 300),
       vsync: this,
