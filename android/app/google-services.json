@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367650332104",
+    "project_id": "genai-b1578",
+    "storage_bucket": "genai-b1578.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367650332104:android:9e86fd6d5ffad83db634fd",
+        "android_client_info": {
+          "package_name": "com.example.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8F0aFQOM_FbxZE9ftE6pWY4CcC3BLVUo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
